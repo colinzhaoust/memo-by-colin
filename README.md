@@ -1,67 +1,137 @@
+<div align="center">
+
+<img src="docs/screenshots/icon.png" width="104" alt="Memo by Colin icon">
+
 # Memo by Colin
 
-A small, native desktop sticky-note app for macOS. Each note is its own rounded window that floats on your desktop. Notes support light rich text, checklists and Notion-style typing shortcuts. The app has no subscription and makes no network calls; your notes stay on your Mac.
+**Sticky notes for your Mac desktop, with rich text, checklists and the shortcuts you already know.**
 
-The app installs as **Memo Premium**.
+![macOS 15+](https://img.shields.io/badge/macOS-15%2B-black?logo=apple)
+![Swift](https://img.shields.io/badge/Swift-SwiftUI%20%2B%20AppKit-F05138?logo=swift&logoColor=white)
+![No dependencies](https://img.shields.io/badge/dependencies-none-6c9)
+![Offline](https://img.shields.io/badge/network-none-8a8)
 
-<p>
-  <img src="docs/screenshots/note.png" width="300" alt="A note with a heading, a checklist, a highlight and a link">
-  <img src="docs/screenshots/style-panel.png" width="250" alt="The style panel: text styles, size presets and colours">
-  <img src="docs/screenshots/font-panel.png" width="250" alt="The font panel, each font shown in itself">
-</p>
+English · [中文](#中文说明)
 
-## What it does
+<img src="docs/screenshots/hero.png" width="860" alt="Five sticky notes on a desktop: a weekly plan, a grocery checklist, ideas in a serif font, a collapsed flight note and a reminder">
 
-- **Notes on the desktop.** Hover a note to show ✕ (close; it stays in the list), **Aa** (styles, size, colour, font) and **⋯** (everything else). Double-click the top of a note, or press ⌘M, to collapse it to one line.
-- **Rich text with familiar shortcuts.** These follow Google Docs and Notion:
-  - ⌘B, ⌘I, ⌘U for bold, italic and underline; ⇧⌘X strikethrough; ⇧⌘H highlight; ⌘E code; ⌘\ clears formatting.
-  - ⌘K adds a link. Pasting a URL over selected text also links it.
-  - ⌥⌘1, 2 and 3 make headings; ⌥⌘0 returns to body text.
-  - ⇧⌘7, 8 and 9 make numbered, bulleted and check lists.
-- **Formatting as you type.** `->` becomes →, and `--` becomes —. At the start of a line, `- ` makes a bullet, `[] ` a checkbox and `# ` a heading. `**bold**`, `*italic*`, `` `code` `` and `~~strike~~` format when you type the closing mark.
-- **Checklists.** Click a ☐ to tick it, or press ⌘↩. Return continues a list, and Return on an empty item ends it. Tab and ⇧Tab indent.
-- **Fonts and sizes.** About 40 fonts, shown in themselves: system, Chinese, English and handwriting. Apple's downloadable Chinese fonts (Yuanti, Xingkai, Hannotate and others) download on first use. Pick a size from presets (12–48), or turn on *Scale text with the note* so text grows and shrinks as you resize the note.
-- **14 paper colours** (⌘1–⌘9 for the first nine), seven size presets, keep-on-top, show on all desktops, lock, hide while screen sharing.
-- **Attachments, share and export.** Drop in files or images, share text, and export a note as text or as a picture.
-- **All notes in one place.** Search, archive, and *Recently Deleted*, where deleted notes stay for 30 days.
-- **Shortcuts anywhere on your Mac.** ⌃⌥N makes a new note; ⌃⌥S hides or shows all notes.
-- **Chinese or English interface.** Choose in Settings (⌘,); by default it follows the system.
+</div>
 
-<img src="docs/screenshots/all-notes.png" width="520" alt="The All Notes window">
+<br>
+
+Each note is a small rounded window that floats on your desktop. You write in it the way you write in Notion or Google Docs, and it stays out of the way until you need it. There is no account and no subscription, and the app makes no network calls: your notes stay on your Mac.
+
+## Highlights
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Write naturally**<br>
+<sub>⌘B, ⌘I, ⌘K, headings and lists work as they do in Docs and Notion. Type `->`, `- ` or `**bold**` and the text formats itself.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**Checklists that behave**<br>
+<sub>Click a box to tick it. Return continues the list, and an empty item ends it. Ticked items fade and strike through.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**Make it yours**<br>
+<sub>14 paper colours and about 40 fonts, each shown in itself, including Chinese and handwriting faces. Text can scale with the note.</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Stays out of the way**<br>
+<sub>Double-click the top of a note to fold it into one line. Notes not in use fade. ⌃⌥S hides every note at once.</sub>
+
+</td>
+<td valign="top">
+
+**Keeps everything**<br>
+<sub>All notes are in one searchable list, with an archive. Deleted notes wait 30 days in *Recently Deleted*.</sub>
+
+</td>
+<td valign="top">
+
+**Small and native**<br>
+<sub>Plain Swift with no dependencies, under 1 MB, Apple silicon and Intel. The interface is in English or Chinese.</sub>
+
+</td>
+</tr>
+</table>
+
+## A closer look
+
+<div align="center">
+<img src="docs/screenshots/panels.png" width="640" alt="The Aa panel: text styles, size presets, colours, and a font list where every font is shown in itself">
+<br><sub>The <b>Aa</b> panel: styles, sizes and colours on one page, and fonts on the other.</sub>
+<br><br>
+<img src="docs/screenshots/list.png" width="640" alt="The All Notes window with search, archive and recently deleted">
+<br><sub><b>All Notes</b>: every note in one place, with an archive and a 30-day trash.</sub>
+</div>
+
+## Shortcuts
+
+| In a note | | Formatting | |
+|---|---|---|---|
+| ⌘N | New note | ⌘B · ⌘I · ⌘U | Bold · italic · underline |
+| ⌘M or double-click the top | Collapse / expand | ⇧⌘X | Strikethrough |
+| ⌘T | Font, size and colour | ⇧⌘H | Highlight |
+| ⌘1 … ⌘9 | Paper colour | ⌘E | Code |
+| ⌘= · ⌘- | Bigger · smaller text | ⌘K | Link (or paste a URL over selected text) |
+| ⌃⌥N *(anywhere)* | New note from any app | ⌥⌘1 · 2 · 3 · 0 | Heading 1 · 2 · 3 · body |
+| ⌃⌥S *(anywhere)* | Hide / show all notes | ⇧⌘7 · 8 · 9 | Numbered · bulleted · check list |
+| | | ⌘↩ | Tick / untick |
+| | | ⌘\ | Clear formatting |
+
+**As you type:**
+
+| Type | Get | Type | Get |
+|---|---|---|---|
+| `- ` at line start | • bullet | `**word**` | **bold** |
+| `[] ` at line start | ☐ checkbox | `*word*` | *italic* |
+| `# `, `## `, `### ` | headings | `` `word` `` | `code` |
+| `->` `<-` `=>` | → ← ⇒ | `~~word~~` | ~~strike~~ |
+| `--` `>=` `<=` `!=` | — ≥ ≤ ≠ | | |
 
 ## Install
 
-Requirements: macOS 15 or later, and Apple's Command Line Tools (`xcode-select --install`). Xcode itself is not needed.
+You need macOS 15 or later and Apple's Command Line Tools. Xcode itself is not needed.
 
 ```bash
+xcode-select --install          # once, if you don't have the tools yet
 git clone https://github.com/colinzhaoust/memo-by-colin.git
 cd memo-by-colin
 ./build.sh
 ```
 
-`build.sh` compiles a universal app for Apple silicon and Intel, signs it for your own Mac, and installs it to `/Applications/Memo Premium.app`.
+`build.sh` compiles one app for both Apple silicon and Intel, signs it for your Mac, and installs **Memo by Colin** to `/Applications`. To open it automatically, turn on *Open at login* in Settings (⌘,).
 
-### Sharing a build
+## Share it with a friend
 
 ```bash
 ./package.sh
 ```
 
-This writes `~/Desktop/Memo-Premium.zip`: the app plus a short note, in Chinese and English, on how to open it. Your notes are not inside the app, so nothing personal is shared.
+This writes `~/Desktop/Memo-by-Colin.zip`, which holds the app and a short note on how to open it. Your notes are not inside the app, so nothing personal goes with it.
 
-The app is not notarized by Apple, so the first launch on another Mac is blocked once. To allow it, open System Settings → Privacy & Security and click **Open Anyway**. Or run this once in Terminal:
+The app is not notarized by Apple, so macOS blocks the first launch on another Mac. Your friend opens **System Settings → Privacy & Security** and clicks **Open Anyway**. Or they run this once:
 
 ```bash
-xattr -dr com.apple.quarantine "/Applications/Memo Premium.app"
+xattr -dr com.apple.quarantine "/Applications/Memo by Colin.app"
 ```
 
-## Where notes live
+<details>
+<summary><b>Working on the code</b></summary>
+<br>
 
-`~/Library/Application Support/Bianlitie/memos.json` holds every note; `attachments/<note id>/` holds copies of attached files. Formatting is stored as meaning (bold, heading, link) rather than as fonts, so changing a note's font or size never loses formatting.
-
-## Working on the code
-
-Plain Swift, SwiftUI and AppKit, in `Sources/`:
+Plain Swift, SwiftUI and AppKit, built with `swiftc` and no project file.
 
 | File | What it holds |
 |---|---|
@@ -76,29 +146,32 @@ Plain Swift, SwiftUI and AppKit, in `Sources/`:
 | `Model.swift`, `Store.swift` | Notes, colours, sizes, saving |
 | `L10n.swift`, `HotKeys.swift` | Interface language, global shortcuts |
 
-Notes for changing the code:
-
-- **No `@State`.** The Command Line Tools ship without SwiftUI's macro plugin, so `@State` will not compile. Use `@StateObject` with `Box` (in `Model.swift`).
+- **Where notes live.** `~/Library/Application Support/Bianlitie/memos.json`, plus `attachments/<note id>/`. Formatting is stored as meaning (bold, heading, link) rather than as fonts, so changing a note's font never loses formatting.
+- **No `@State`.** The Command Line Tools ship without SwiftUI's macro plugin, so use `@StateObject` with `Box` (in `Model.swift`) instead.
 - **Interface text comes in pairs:** `T("中文", "English")`.
-- **Testing without your real notes.** Set `BLT_DATA_DIR=<folder>` and `BLT_SNAPSHOT_DIR=<folder>`, then run the binary inside the app. It draws every window to a PNG and quits. `BLT_SNAPSHOT_SETFONT=<font id>` changes the first note's font the way the panel does. `BLT_SNAPSHOT_PAGE=1` opens the panel's Font page.
+- **Screenshots.** `Tools/make_screenshots.sh` rebuilds every image in this README from `Tools/demo/memos.json`. It runs the app's snapshot mode (`BLT_DATA_DIR`, `BLT_SNAPSHOT_DIR`) on a throwaway copy, so your own notes are never touched.
 
----
+</details>
 
-## 中文简介
+<details id="中文说明">
+<summary><b>中文说明</b></summary>
+<br>
 
-一个 macOS 原生的桌面便利贴应用：每张便利贴都是一个圆角小窗口，浮在桌面上。没有订阅，不联网，数据只存在你自己的 Mac 上。
+**Memo by Colin** 是一个 macOS 原生的桌面便利贴应用。每张便利贴都是一个圆角小窗口，浮在桌面上。不用注册，没有订阅，也不联网，数据只存在你自己的 Mac 上。
 
-主要功能：
-
-- **格式和快捷键**：常用快捷键和 Google Docs、Notion 一样，边打字边自动转换格式。
-- **清单**：点 ☐ 打勾，回车自动续上列表。
-- **字体和字号**：约 40 种字体，在选择列表里用各自的字体显示；字号可以设成跟随便利贴大小缩放。
-- **外观和窗口**：14 种颜色；双击便利贴顶部收起；置顶；在所有桌面显示；锁定。
-- **附件和导出**：可以添加附件，分享，导出成文本或图片。
-- **管理**：所有便利贴集中在一个列表里，可以归档；删除的便利贴在「最近删除」里保留 30 天。
-- **全局快捷键**：在任何应用里按 ⌃⌥N 新建便利贴，⌃⌥S 隐藏或显示全部。
-- **界面语言**：中文和英文可以在设置里切换。
+- **写起来顺手**：⌘B、⌘I、⌘K、标题、列表都和 Google Docs、Notion 一样。输入 `->`、`- `、`**粗体**` 会自动转换格式。
+- **清单**：点 ☐ 打勾；回车续上列表，在空的一项上回车结束列表。
+- **字体和颜色**：14 种纸色。约 40 种字体，在选择列表里用各自的字体显示，包括苹果自带的中文字体，第一次使用时自动下载。字号可以设成跟随便利贴大小缩放。
+- **不打扰**：双击便利贴顶部，它会收起成一行。不用的便利贴会自动变淡；按 ⌃⌥S 一键隐藏全部。
+- **不丢东西**：所有便利贴都在一个可以搜索的列表里，可以归档；删除的便利贴在「最近删除」里保留 30 天。
+- **界面语言**：在设置（⌘,）里切换中文 / English。
 
 **安装**：先装好命令行工具（`xcode-select --install`），然后在项目文件夹里运行 `./build.sh`。
 
-**分享给朋友**：运行 `./package.sh`，会在桌面生成一个压缩包。朋友第一次打开时，需要在「系统设置 → 隐私与安全性」里点「仍要打开」。
+**分享给朋友**：运行 `./package.sh`，桌面上会生成一个压缩包。朋友第一次打开时，在「系统设置 → 隐私与安全性」里点「仍要打开」就行。
+
+</details>
+
+<br>
+
+<div align="center"><sub>Made by Colin.</sub></div>

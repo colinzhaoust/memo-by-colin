@@ -17,7 +17,7 @@ struct NoteTextView: NSViewRepresentable {
         scroll.autohidesScrollers = true
         scroll.verticalScroller = ThinScroller()
         scroll.scrollerStyle = .overlay
-        if ProcessInfo.processInfo.environment["BLT_SNAPSHOT_DIR"] != nil {
+        if ProcessInfo.processInfo.environment["BLT_SNAPSHOT_SCROLLBAR"] != nil {
             scroll.scrollerStyle = .legacy // test aid: keep the bar visible for screenshots
             scroll.autohidesScrollers = false
         }

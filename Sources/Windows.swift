@@ -102,6 +102,7 @@ final class MemoWindowController: NSObject, NSWindowDelegate {
         let host = NSHostingView(rootView: MemoView(id: memo.id, ui: ui).environmentObject(MemoStore.shared))
         host.sizingOptions = []
         window.contentView = host
+        window.minSize = NSSize(width: 160, height: 120) // after the content view, which may reset it
         window.setFrame(rect, display: false)
         if memo.frame == nil {
             window.center()
@@ -137,10 +138,13 @@ final class MemoWindowController: NSObject, NSWindowDelegate {
         let top = f.maxY
         if c {
             expandedHeight = max(f.height, 120)
+            // macOS keeps resizable windows taller than one line; a collapsed note is not resizable.
+            window.styleMask.remove(.resizable)
             window.minSize = NSSize(width: 160, height: headerHeight)
             window.maxSize = NSSize(width: 10_000, height: headerHeight)
             f.size.height = headerHeight
         } else {
+            window.styleMask.insert(.resizable)
             window.minSize = NSSize(width: 160, height: 120)
             window.maxSize = NSSize(width: 10_000, height: 10_000)
             f.size.height = expandedHeight
@@ -178,6 +182,11 @@ final class MemoWindowController: NSObject, NSWindowDelegate {
         }
         let f = FrameBox(r)
         MemoStore.shared.update(id, touch: false) { $0.frame = f }
+    }
+
+    // The hosting view rewrites minSize from its content, so enforce the note's own minimum here.
+    func windowWillResize(_ sender: NSWindow, to size: NSSize) -> NSSize {
+        NSSize(width: max(size.width, 160), height: isCollapsed ? headerHeight : max(size.height, 120))
     }
 
     func windowDidMove(_ n: Notification) { saveFrame() }

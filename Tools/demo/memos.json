@@ -1,0 +1,165 @@
+[
+ {
+  "id": "8E7FCA18-BBDE-5038-BBBD-64CC4FB523C2",
+  "text": "This week\n☑ Send the CV\n☐ Prep for the interview → Friday\n☐ Book the dentist\n• Read the application guide\n• Bold, italic, struck and code",
+  "runs": [
+   {
+    "t": "This week",
+    "hd": 1
+   },
+   {
+    "t": "\n☑ Send the "
+   },
+   {
+    "t": "CV",
+    "b": true
+   },
+   {
+    "t": "\n☐ Prep for the "
+   },
+   {
+    "t": "interview",
+    "h": true
+   },
+   {
+    "t": " → Friday\n☐ Book the dentist\n• Read the "
+   },
+   {
+    "t": "application guide",
+    "l": "https://example.com"
+   },
+   {
+    "t": "\n• "
+   },
+   {
+    "t": "Bold",
+    "b": true
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "italic",
+    "i": true
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "struck",
+    "s": true
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "code",
+    "c": true
+   }
+  ],
+  "color": "yellow",
+  "frame": {
+   "x": 200,
+   "y": 200,
+   "w": 300,
+   "h": 300
+  },
+  "isOpen": true,
+  "fontSize": 16
+ },
+ {
+  "id": "6D610E9A-9C35-51E9-8629-2F2E613998EE",
+  "text": "Groceries\n☐ Oat milk\n☐ Eggs\n☑ Coffee beans\n☐ Lemons\n☐ Basil",
+  "runs": [
+   {
+    "t": "Groceries",
+    "hd": 2
+   },
+   {
+    "t": "\n☐ Oat milk\n☐ Eggs\n☑ Coffee beans\n☐ Lemons\n☐ Basil"
+   }
+  ],
+  "color": "mint",
+  "frame": {
+   "x": 200,
+   "y": 200,
+   "w": 220,
+   "h": 262
+  },
+  "isOpen": true,
+  "font": "Noteworthy",
+  "fontSize": 17
+ },
+ {
+  "id": "470187D7-A522-5E64-AE5A-02930FEEB08E",
+  "text": "Ideas\nA sticky note that never asks you to go Premium.\n\nFonts that look like themselves.",
+  "runs": [
+   {
+    "t": "Ideas",
+    "hd": 2
+   },
+   {
+    "t": "\nA sticky note that never asks you to go "
+   },
+   {
+    "t": "Premium",
+    "i": true
+   },
+   {
+    "t": ".\n\nFonts that look like themselves."
+   }
+  ],
+  "color": "lilac",
+  "frame": {
+   "x": 200,
+   "y": 200,
+   "w": 264,
+   "h": 214
+  },
+  "isOpen": true,
+  "font": "serif",
+  "fontSize": 16
+ },
+ {
+  "id": "A5EF16E6-173B-5204-B1BC-E408E685021D",
+  "text": "Flight UA 857 · Gate 12",
+  "runs": [
+   {
+    "t": "Flight UA 857 · Gate 12"
+   }
+  ],
+  "color": "blue",
+  "frame": {
+   "x": 200,
+   "y": 200,
+   "w": 300,
+   "h": 200
+  },
+  "isOpen": true,
+  "collapsed": true,
+  "fontSize": 15
+ },
+ {
+  "id": "020D8D8A-BB9D-55C2-BBE5-96DE1421385F",
+  "text": "Call Mom ☎︎\nSunday, 8 pm",
+  "runs": [
+   {
+    "t": "Call Mom ☎︎",
+    "b": true
+   },
+   {
+    "t": "\nSunday, 8 pm"
+   }
+  ],
+  "color": "coral",
+  "frame": {
+   "x": 200,
+   "y": 200,
+   "w": 210,
+   "h": 140
+  },
+  "isOpen": true,
+  "font": "rounded",
+  "fontSize": 22
+ }
+]

@@ -23,12 +23,14 @@ struct MemoView: View {
     private func content(_ m: Memo) -> some View {
         VStack(spacing: 0) {
             MemoHeader(memo: m, ui: ui, showControls: hovering.value || m.text.isEmpty || m.collapsed || ui.formatOpen)
+                .frame(maxHeight: m.collapsed ? .infinity : nil) // a collapsed note is all header, title centred
             if !m.collapsed {
                 editor(m)
                 if !m.attachments.isEmpty { AttachmentStrip(memo: m) }
             }
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        // minHeight 0: the content never forces the window taller (a collapsed note is one header tall).
+        .frame(minWidth: 0, maxWidth: .infinity, minHeight: 0, maxHeight: .infinity, alignment: .top)
         .background(m.color.paper)
         .ignoresSafeArea()
         .environment(\.colorScheme, .light)

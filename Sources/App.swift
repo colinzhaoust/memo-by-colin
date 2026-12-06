@@ -7,13 +7,13 @@ struct BianlitieApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
 
     var body: some Scene {
-        MenuBarExtra(T("便利贴", "Memo Premium"), systemImage: "note.text") {
+        MenuBarExtra(T("便利贴", "Memo by Colin"), systemImage: "note.text") {
             Button(T("新便利贴", "New Note") + "　\(HotKeys.newNoteLabel)") { WindowManager.shared.newMemo() }
             Button(T("显示所有便利贴", "All Notes")) { WindowManager.shared.showList() }
             Button(T("隐藏 / 显示便利贴", "Hide / Show Notes") + "　\(HotKeys.hideAllLabel)") { WindowManager.shared.toggleHideAll() }
             Button(T("整理便利贴", "Arrange Notes")) { WindowManager.shared.arrange() }
             Divider()
-            Button(T("退出 Memo Premium", "Quit Memo Premium")) { NSApp.terminate(nil) }
+            Button(T("退出 Memo by Colin", "Quit Memo by Colin")) { NSApp.terminate(nil) }
         }
 
         Settings {
@@ -242,8 +242,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 enum Snapshot {
     static func run(to dir: String) {
         WindowManager.shared.showList()
-        if let m = MemoStore.shared.memos.first(where: { $0.isOpen && !$0.collapsed && !$0.archived && !$0.isDeleted }) {
-            if let f = ProcessInfo.processInfo.environment["BLT_SNAPSHOT_SETFONT"] {
+        let env = ProcessInfo.processInfo.environment
+        if env["BLT_SNAPSHOT_NOPANEL"] == nil,
+           let m = MemoStore.shared.memos.first(where: { $0.isOpen && !$0.collapsed && !$0.archived && !$0.isDeleted }) {
+            if let f = env["BLT_SNAPSHOT_SETFONT"] {
                 MemoStore.shared.update(m.id, touch: false) {
                     $0.font = f
                     $0.fontSize = 22
@@ -262,9 +264,15 @@ enum Snapshot {
         DispatchQueue.main.asyncAfter(deadline: .now() + 2) {
             MainActor.assumeIsolated {
                 for (i, w) in NSApp.windows.enumerated() where w.isVisible {
-                    guard let v = w.contentView, let rep = v.bitmapImageRepForCachingDisplay(in: v.bounds) else { continue }
+                    // Always 2x, whatever the screen, so README images are sharp.
+                    guard let v = w.contentView, v.bounds.width > 1,
+                          let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: Int(v.bounds.width * 2), pixelsHigh: Int(v.bounds.height * 2),
+                                                     bitsPerSample: 8, samplesPerPixel: 4, hasAlpha: true, isPlanar: false,
+                                                     colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0) else { continue }
+                    rep.size = v.bounds.size
                     v.cacheDisplay(in: v.bounds, to: rep)
-                    let name = (w.title.isEmpty ? "window" : w.title).replacingOccurrences(of: "/", with: "-")
+                    let isPanel = String(describing: type(of: w)).contains("Popover")
+                    let name = (isPanel ? "panel" : (w.title.isEmpty ? "window" : w.title)).replacingOccurrences(of: "/", with: "-")
                     try? rep.representation(using: .png, properties: [:])?
                         .write(to: URL(fileURLWithPath: "\(dir)/\(i)-\(name).png"))
                 }
