@@ -87,12 +87,12 @@ Each note is a small rounded window that floats on your desktop. You write in it
 | Keys | Action |
 |---|---|
 | <kbd>⌘</kbd><kbd>N</kbd> | New note |
-| <kbd>⌘</kbd><kbd>M</kbd> or double-click the top | Collapse / expand |
+| <kbd>⌘</kbd><kbd>M</kbd> | Collapse (or double-click the top) |
 | <kbd>⌘</kbd><kbd>T</kbd> | Font, size and colour |
 | <kbd>⌘</kbd><kbd>1</kbd> … <kbd>⌘</kbd><kbd>9</kbd> | Paper colour |
 | <kbd>⌘</kbd><kbd>=</kbd> <kbd>⌘</kbd><kbd>-</kbd> | Bigger / smaller text |
 | <kbd>⌃</kbd><kbd>⌥</kbd><kbd>N</kbd> | New note, from any app |
-| <kbd>⌃</kbd><kbd>⌥</kbd><kbd>S</kbd> | Hide / show all notes, from any app |
+| <kbd>⌃</kbd><kbd>⌥</kbd><kbd>S</kbd> | Hide / show all, from any app |
 
 </td>
 <td valign="top" width="50%">
@@ -101,15 +101,16 @@ Each note is a small rounded window that floats on your desktop. You write in it
 
 | Keys | Action |
 |---|---|
-| <kbd>⌘</kbd><kbd>B</kbd> <kbd>⌘</kbd><kbd>I</kbd> <kbd>⌘</kbd><kbd>U</kbd> | Bold, italic, underline |
+| <kbd>⌘</kbd><kbd>B</kbd> <kbd>I</kbd> <kbd>U</kbd> | Bold, italic, underline |
 | <kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd> | Strikethrough |
 | <kbd>⇧</kbd><kbd>⌘</kbd><kbd>H</kbd> | Highlight |
 | <kbd>⌘</kbd><kbd>E</kbd> | Code |
 | <kbd>⌘</kbd><kbd>K</kbd> | Link |
-| <kbd>⌥</kbd><kbd>⌘</kbd><kbd>1</kbd> – <kbd>3</kbd> | Headings (<kbd>0</kbd> for body) |
-| <kbd>⇧</kbd><kbd>⌘</kbd><kbd>7</kbd> <kbd>8</kbd> <kbd>9</kbd> | Numbered, bulleted, check list |
+| <kbd>⌥</kbd><kbd>⌘</kbd><kbd>1</kbd> – <kbd>3</kbd> | Headings |
+| <kbd>⌥</kbd><kbd>⌘</kbd><kbd>0</kbd> | Body text |
+| <kbd>⇧</kbd><kbd>⌘</kbd><kbd>7</kbd> <kbd>8</kbd> <kbd>9</kbd> | Lists: 1. • ☐ |
 | <kbd>⌘</kbd><kbd>Return</kbd> | Tick / untick |
-| <kbd>⌘</kbd><kbd>\</kbd> | Clear formatting |
+| <kbd>⌘</kbd><kbd>&#92;</kbd> | Clear formatting |
 
 </td>
 </tr>
