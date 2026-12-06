@@ -78,17 +78,42 @@ Each note is a small rounded window that floats on your desktop. You write in it
 
 ## Shortcuts
 
-| In a note | | Formatting | |
-|---|---|---|---|
-| ⌘N | New note | ⌘B · ⌘I · ⌘U | Bold · italic · underline |
-| ⌘M or double-click the top | Collapse / expand | ⇧⌘X | Strikethrough |
-| ⌘T | Font, size and colour | ⇧⌘H | Highlight |
-| ⌘1 … ⌘9 | Paper colour | ⌘E | Code |
-| ⌘= · ⌘- | Bigger · smaller text | ⌘K | Link (or paste a URL over selected text) |
-| ⌃⌥N *(anywhere)* | New note from any app | ⌥⌘1 · 2 · 3 · 0 | Heading 1 · 2 · 3 · body |
-| ⌃⌥S *(anywhere)* | Hide / show all notes | ⇧⌘7 · 8 · 9 | Numbered · bulleted · check list |
-| | | ⌘↩ | Tick / untick |
-| | | ⌘\ | Clear formatting |
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**Notes**
+
+| Keys | Action |
+|---|---|
+| <kbd>⌘</kbd><kbd>N</kbd> | New note |
+| <kbd>⌘</kbd><kbd>M</kbd> or double-click the top | Collapse / expand |
+| <kbd>⌘</kbd><kbd>T</kbd> | Font, size and colour |
+| <kbd>⌘</kbd><kbd>1</kbd> … <kbd>⌘</kbd><kbd>9</kbd> | Paper colour |
+| <kbd>⌘</kbd><kbd>=</kbd> <kbd>⌘</kbd><kbd>-</kbd> | Bigger / smaller text |
+| <kbd>⌃</kbd><kbd>⌥</kbd><kbd>N</kbd> | New note, from any app |
+| <kbd>⌃</kbd><kbd>⌥</kbd><kbd>S</kbd> | Hide / show all notes, from any app |
+
+</td>
+<td valign="top" width="50%">
+
+**Formatting**
+
+| Keys | Action |
+|---|---|
+| <kbd>⌘</kbd><kbd>B</kbd> <kbd>⌘</kbd><kbd>I</kbd> <kbd>⌘</kbd><kbd>U</kbd> | Bold, italic, underline |
+| <kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd> | Strikethrough |
+| <kbd>⇧</kbd><kbd>⌘</kbd><kbd>H</kbd> | Highlight |
+| <kbd>⌘</kbd><kbd>E</kbd> | Code |
+| <kbd>⌘</kbd><kbd>K</kbd> | Link |
+| <kbd>⌥</kbd><kbd>⌘</kbd><kbd>1</kbd> – <kbd>3</kbd> | Headings (<kbd>0</kbd> for body) |
+| <kbd>⇧</kbd><kbd>⌘</kbd><kbd>7</kbd> <kbd>8</kbd> <kbd>9</kbd> | Numbered, bulleted, check list |
+| <kbd>⌘</kbd><kbd>Return</kbd> | Tick / untick |
+| <kbd>⌘</kbd><kbd>\</kbd> | Clear formatting |
+
+</td>
+</tr>
+</table>
 
 **As you type:**
 
